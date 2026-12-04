@@ -1,6 +1,25 @@
-# Shawng Labya
-# shawnglabya.github.io
-This is my personal web
+# _Shawng Labya_
+> Payap University, Department of Hospitality Industry Management <br />
+> Amphur Muang, Chiang Mai 50000, Thailand<br />
+
+> Second year of Hospitality Industry Management of Payap University, International College 
 
 # Education
-* Payap University, Department of Hospitality Industry Management 
+* ICTC International High School
+* General Education Development
+* Payap University 
+
+# Experience
+* Volunteered for Environmental Care Volunteer Project
+* Volunteered at Cad event
+  
+
+
+# Interests
+* doing art craft
+* horse riding 
+* Bible study
+
+
+# Contact Info
+* [Web Page](https://github.com/shawnglabya/shawnglabya.github.io/edit/main/README.md)
