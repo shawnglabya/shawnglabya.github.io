@@ -1,6 +1,6 @@
 # _Shawng Labya_
 > Payap University, Department of Hospitality Industry Management <br />
-> Amphur Muang, Chiang Mai 50000, Thailand<br />
+> San Kamphaeng, Chiang Mai 50130, Thailand<br />
 
 > Second year of Hospitality Industry Management of Payap University, International College 
 
