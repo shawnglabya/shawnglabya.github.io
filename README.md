@@ -22,5 +22,5 @@
 
 
 # Contact Info
-* https://shawnglabya.github.io
+* [Web Page](https://shawnglabya.github.io)
   
