@@ -22,4 +22,5 @@
 
 
 # Contact Info
-* [Web Page](https://github.com/shawnglabya/shawnglabya.github.io/edit/main/README.md)
+* https://shawnglabya.github.io
+  
